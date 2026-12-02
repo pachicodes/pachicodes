@@ -13,9 +13,9 @@ src="https://img.shields.io/twitter/follow/pachicodes?logo=twitter&style=for-the
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [5 things to check before reusing an automation](https://dev.to/abmlib/5-things-to-check-before-reusing-an-automation-1a4k)
 - [What makes an automation trustworthy?](https://dev.to/abmlib/what-makes-an-automation-trustworthy-4o46)
 - [Automation governance: why reuse needs more than templates](https://dev.to/abmlib/automation-governance-why-reuse-needs-more-than-templates-279p)
 - [Connecting AI Agents to PDF Tools with Foxit’s MCP Server](https://dev.to/pachicodes/connecting-ai-agents-to-pdf-tools-with-foxits-mcp-server-1h7b)
 - [How ABMLib blueprints work](https://dev.to/abmlib/how-abmlib-blueprints-work-2mkh)
-- [Platform-Agnostic Automation: What it means and why it matters](https://dev.to/abmlib/platform-agnostic-automation-what-it-means-and-why-it-matters-4bek)
 <!-- BLOG-POST-LIST:END -->
