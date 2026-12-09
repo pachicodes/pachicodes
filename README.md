@@ -13,9 +13,9 @@ src="https://img.shields.io/twitter/follow/pachicodes?logo=twitter&style=for-the
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [Sandbox testing: what it is and when to use it](https://dev.to/abmlib/sandbox-testing-what-it-is-and-when-to-use-it-4ip)
 - [What If Your Phone Could Work Across Apps?](https://dev.to/pachicodes/what-if-your-phone-could-work-across-apps-5e4d)
 - [5 things to check before reusing an automation](https://dev.to/abmlib/5-things-to-check-before-reusing-an-automation-1a4k)
 - [What makes an automation trustworthy?](https://dev.to/abmlib/what-makes-an-automation-trustworthy-4o46)
 - [Automation governance: why reuse needs more than templates](https://dev.to/abmlib/automation-governance-why-reuse-needs-more-than-templates-279p)
-- [Connecting AI Agents to PDF Tools with Foxit’s MCP Server](https://dev.to/pachicodes/connecting-ai-agents-to-pdf-tools-with-foxits-mcp-server-1h7b)
 <!-- BLOG-POST-LIST:END -->
