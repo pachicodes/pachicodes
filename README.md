@@ -13,9 +13,9 @@ src="https://img.shields.io/twitter/follow/pachicodes?logo=twitter&style=for-the
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [5 common mistakes when building automation workflows](https://dev.to/abmlib/5-common-mistakes-when-building-automation-workflows-ped)
 - [From automation to documentation: capturing knowledge in workflows](https://dev.to/abmlib/from-automation-to-documentation-capturing-knowledge-in-workflows-2kj4)
 - [Understanding automation versioning](https://dev.to/abmlib/understanding-automation-versioning-348)
 - [Sandbox testing: what it is and when to use it](https://dev.to/abmlib/sandbox-testing-what-it-is-and-when-to-use-it-4ip)
 - [What If Your Phone Could Work Across Apps?](https://dev.to/pachicodes/what-if-your-phone-could-work-across-apps-5e4d)
-- [5 things to check before reusing an automation](https://dev.to/abmlib/5-things-to-check-before-reusing-an-automation-1a4k)
 <!-- BLOG-POST-LIST:END -->
